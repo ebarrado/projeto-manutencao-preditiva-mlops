@@ -5,7 +5,7 @@
     "artifact_path": "models/modelo_manutencao_v0_1_0.pkl",
     "metrics_path": "reports/metricas_modelo_v0_1_0.json",
     "dataset_path": "data/raw/dados_manutencao_preditiva.csv",
-    "created_at": "2026-06-24T16:20:06.256826",
+    "created_at": "2026-06-24T16:34:46.438085",
     "stage": "development",
     "description": "Primeira versão didática do modelo para manutenção preditiva."
 }
